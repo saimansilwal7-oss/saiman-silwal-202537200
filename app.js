@@ -395,8 +395,8 @@ const STATIC_TREES = {
 
   "Week 11.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
   "Week 12": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
-  "Week 12.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
-  "Week 13.1": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
+  "Week 12.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"extra-exercises.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
+  "Week 13.1": [{ "path":"index.html","type":"blob","size":0 },{ "path":"extra-exercises.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
   "Week 13.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 },{ "path":"react-router-source.jsx","type":"blob","size":0 }],
   "Week 14.1": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
   "Week 14.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 },{ "path":"package.json","type":"blob","size":0 },{ "path":"server.js","type":"blob","size":0 },{ "path":"students.json","type":"blob","size":0 }]
