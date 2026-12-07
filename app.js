@@ -379,18 +379,20 @@ const STATIC_TREES = {
     { "path": "README.md", "type": "blob", "size": 1100 }
   ],
   "Week 11.1": [
-    { "path": "README.md", "type": "blob", "size": 2750 },
-    { "path": "package.json", "type": "blob", "size": 522 },
-    { "path": "preview.html", "type": "blob", "size": 667 },
-    { "path": "preview.js", "type": "blob", "size": 4781 },
-    { "path": "public/index.html", "type": "blob", "size": 474 },
-    { "path": "src/App.js", "type": "blob", "size": 2102 },
+    { "path": "README.md", "type": "blob", "size": 1618 },
+    { "path": "package.json", "type": "blob", "size": 531 },
+    { "path": "public", "type": "tree", "size": 0 },
+    { "path": "public/index.html", "type": "blob", "size": 463 },
+    { "path": "src", "type": "tree", "size": 0 },
+    { "path": "src/App.js", "type": "blob", "size": 1952 },
     { "path": "src/index.js", "type": "blob", "size": 255 },
-    { "path": "src/data/projects.js", "type": "blob", "size": 1743 },
-    { "path": "src/components/ProjectCard.js", "type": "blob", "size": 1037 },
-    { "path": "src/components/ProjectList.js", "type": "blob", "size": 420 },
-    { "path": "src/components/FilterBar.js", "type": "blob", "size": 617 },
-    { "path": "src/styles/App.css", "type": "blob", "size": 4768 }
+    { "path": "src/components", "type": "tree", "size": 0 },
+    { "path": "src/components/FilterBar.js", "type": "blob", "size": 570 },
+    { "path": "src/components/ProjectCard.js", "type": "blob", "size": 825 },
+    { "path": "src/components/ProjectList.js", "type": "blob", "size": 554 },
+    { "path": "src/data", "type": "tree", "size": 0 },
+    { "path": "src/data/projects.js", "type": "blob", "size": 1465 },
+    { "path": "src/styles.css", "type": "blob", "size": 3967 }
   ],
 
   "Week 11.2": [
