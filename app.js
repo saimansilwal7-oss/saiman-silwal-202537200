@@ -399,20 +399,21 @@ const STATIC_TREES = {
     { "path":"product-cards.html","type":"blob","size":2666 }
   ],
   "Week 12": [
-    { "path":"index.html","type":"blob","size":4639 },{ "path":"README.md","type":"blob","size":574 },
+    { "path":"index.html","type":"blob","size":4706 },{ "path":"README.md","type":"blob","size":574 },
     { "path":"visibility-toggle.html","type":"blob","size":1670 },{ "path":"task-manager.html","type":"blob","size":2387 },
-    { "path":"shared-counters.html","type":"blob","size":2106 }
+    { "path":"shared-counters.html","type":"blob","size":2106 },{ "path":"shopping-cart.html","type":"blob","size":2933 }
   ],
   "Week 12.2": [
-    { "path":"index.html","type":"blob","size":4858 },{ "path":"extra-exercises.html","type":"blob","size":3891 },
+    { "path":"index.html","type":"blob","size":4948 },{ "path":"extra-exercises.html","type":"blob","size":3891 },
     { "path":"README.md","type":"blob","size":803 },{ "path":"page-title-sync.html","type":"blob","size":2009 },
     { "path":"react-stopwatch.html","type":"blob","size":1973 },{ "path":"user-profile-fetch.html","type":"blob","size":2183 },
-    { "path":"counter-with-history.html","type":"blob","size":1767 }
+    { "path":"counter-with-history.html","type":"blob","size":1767 },{ "path":"api-effects-dashboard.html","type":"blob","size":3845 }
   ],
   "Week 13.1": [
-    { "path":"index.html","type":"blob","size":5423 },{ "path":"extra-exercises.html","type":"blob","size":3411 },
+    { "path":"index.html","type":"blob","size":5556 },{ "path":"extra-exercises.html","type":"blob","size":3411 },
     { "path":"README.md","type":"blob","size":767 },{ "path":"react-registration-wizard.html","type":"blob","size":3358 },
-    { "path":"controlled-profile-editor.html","type":"blob","size":2067 },{ "path":"skill-checklist.html","type":"blob","size":1873 }
+    { "path":"controlled-profile-editor.html","type":"blob","size":2067 },{ "path":"skill-checklist.html","type":"blob","size":1873 },
+    { "path":"contact-form.html","type":"blob","size":2661 },{ "path":"course-feedback.html","type":"blob","size":2466 }
   ],
   "Week 13.2": [
     { "path":"index.html","type":"blob","size":4624 },{ "path":"README.md","type":"blob","size":737 },
