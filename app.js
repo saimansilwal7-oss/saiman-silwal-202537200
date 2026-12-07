@@ -391,7 +391,15 @@ const STATIC_TREES = {
     { "path": "src/components/ProjectList.js", "type": "blob", "size": 420 },
     { "path": "src/components/FilterBar.js", "type": "blob", "size": 617 },
     { "path": "src/styles/App.css", "type": "blob", "size": 4768 }
-  ]
+  ],
+
+  "Week 11.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
+  "Week 12": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
+  "Week 12.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
+  "Week 13.1": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
+  "Week 13.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 },{ "path":"react-router-source.jsx","type":"blob","size":0 }],
+  "Week 14.1": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
+  "Week 14.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 },{ "path":"package.json","type":"blob","size":0 },{ "path":"server.js","type":"blob","size":0 },{ "path":"students.json","type":"blob","size":0 }]
 
 };
 const SHARED_FOLDERS = [
@@ -409,7 +417,15 @@ const SHARED_FOLDERS = [
   { label: "Week 9.2", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%209.2" },
   { label: "Week 10.1", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2010.1" },
   { label: "Week 10.2", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2010.2" },
-  { label: "Week 11.1", url: "https://github.com/saimansilwal7-oss/saiman-silwal-202537200/tree/main/Week%2011.1" },
+  { label: "Week 11.1", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2011.1" },
+
+  { label: "Week 11.2", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2011.2" },
+  { label: "Week 12", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2012" },
+  { label: "Week 12.2", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2012.2" },
+  { label: "Week 13.1", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2013.1" },
+  { label: "Week 13.2", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2013.2" },
+  { label: "Week 14.1", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2014.1" },
+  { label: "Week 14.2", url: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2014.2" },
 ];
 
 const elements = {
