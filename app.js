@@ -393,13 +393,46 @@ const STATIC_TREES = {
     { "path": "src/styles/App.css", "type": "blob", "size": 4768 }
   ],
 
-  "Week 11.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
-  "Week 12": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
-  "Week 12.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"extra-exercises.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
-  "Week 13.1": [{ "path":"index.html","type":"blob","size":0 },{ "path":"extra-exercises.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
-  "Week 13.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 },{ "path":"react-router-source.jsx","type":"blob","size":0 }],
-  "Week 14.1": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 }],
-  "Week 14.2": [{ "path":"index.html","type":"blob","size":0 },{ "path":"README.md","type":"blob","size":0 },{ "path":"package.json","type":"blob","size":0 },{ "path":"server.js","type":"blob","size":0 },{ "path":"students.json","type":"blob","size":0 }]
+  "Week 11.2": [
+    { "path":"index.html","type":"blob","size":4924 },{ "path":"README.md","type":"blob","size":662 },
+    { "path":"conditional-rendering.html","type":"blob","size":2769 },{ "path":"course-catalog.html","type":"blob","size":3790 },
+    { "path":"product-cards.html","type":"blob","size":2666 }
+  ],
+  "Week 12": [
+    { "path":"index.html","type":"blob","size":4639 },{ "path":"README.md","type":"blob","size":574 },
+    { "path":"visibility-toggle.html","type":"blob","size":1670 },{ "path":"task-manager.html","type":"blob","size":2387 },
+    { "path":"shared-counters.html","type":"blob","size":2106 }
+  ],
+  "Week 12.2": [
+    { "path":"index.html","type":"blob","size":4858 },{ "path":"extra-exercises.html","type":"blob","size":3891 },
+    { "path":"README.md","type":"blob","size":803 },{ "path":"page-title-sync.html","type":"blob","size":2009 },
+    { "path":"react-stopwatch.html","type":"blob","size":1973 },{ "path":"user-profile-fetch.html","type":"blob","size":2183 },
+    { "path":"counter-with-history.html","type":"blob","size":1767 }
+  ],
+  "Week 13.1": [
+    { "path":"index.html","type":"blob","size":5423 },{ "path":"extra-exercises.html","type":"blob","size":3411 },
+    { "path":"README.md","type":"blob","size":767 },{ "path":"react-registration-wizard.html","type":"blob","size":3358 },
+    { "path":"controlled-profile-editor.html","type":"blob","size":2067 },{ "path":"skill-checklist.html","type":"blob","size":1873 }
+  ],
+  "Week 13.2": [
+    { "path":"index.html","type":"blob","size":4624 },{ "path":"README.md","type":"blob","size":737 },
+    { "path":"react-router-source.jsx","type":"blob","size":992 },{ "path":"react-router-app","type":"tree","size":0 },
+    { "path":"react-router-app/README.md","type":"blob","size":598 },{ "path":"react-router-app/index.html","type":"blob","size":342 },
+    { "path":"react-router-app/package.json","type":"blob","size":410 },{ "path":"react-router-app/vite.config.js","type":"blob","size":143 },
+    { "path":"react-router-app/src","type":"tree","size":0 },{ "path":"react-router-app/src/App.jsx","type":"blob","size":3169 },
+    { "path":"react-router-app/src/main.jsx","type":"blob","size":302 },{ "path":"react-router-app/src/styles.css","type":"blob","size":1352 }
+  ],
+  "Week 14.1": [
+    { "path":"index.html","type":"blob","size":5052 },{ "path":"README.md","type":"blob","size":756 },
+    { "path":"github-repository-explorer.html","type":"blob","size":5429 },{ "path":"fetch-api-exercises.html","type":"blob","size":2813 }
+  ],
+  "Week 14.2": [
+    { "path":"index.html","type":"blob","size":4951 },{ "path":"README.md","type":"blob","size":988 },
+    { "path":"package.json","type":"blob","size":234 },{ "path":"server.js","type":"blob","size":1436 },
+    { "path":"students.json","type":"blob","size":408 },{ "path":"grades.js","type":"blob","size":1634 },
+    { "path":"list-files.js","type":"blob","size":769 },{ "path":"grade-calculator.html","type":"blob","size":1922 },
+    { "path":"practice-exercises.html","type":"blob","size":2487 }
+  ]
 
 };
 const SHARED_FOLDERS = [
