@@ -418,8 +418,8 @@ const STATIC_TREES = {
     { "path":"contact-form.html","type":"blob","size":2661 },{ "path":"course-feedback.html","type":"blob","size":2466 }
   ],
   "Week 13.2": [
-    { "path":"index.html","type":"blob","size":4624 },{ "path":"README.md","type":"blob","size":737 },
-    { "path":"react-router-source.jsx","type":"blob","size":992 },{ "path":"react-router-app","type":"tree","size":0 },
+    { "path":"index.html","type":"blob","size":4697 },{ "path":"README.md","type":"blob","size":911 },
+    { "path":"practice-exercises.html","type":"blob","size":2470 },{ "path":"react-router-source.jsx","type":"blob","size":992 },{ "path":"react-router-app","type":"tree","size":0 },
     { "path":"react-router-app/README.md","type":"blob","size":598 },{ "path":"react-router-app/index.html","type":"blob","size":342 },
     { "path":"react-router-app/package.json","type":"blob","size":410 },{ "path":"react-router-app/vite.config.js","type":"blob","size":143 },
     { "path":"react-router-app/src","type":"tree","size":0 },{ "path":"react-router-app/src/App.jsx","type":"blob","size":3169 },
