@@ -1,0 +1,13 @@
+{
+  "name": "week-14-2-node-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "grades": "node grades.js",
+    "list": "node list-files.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
