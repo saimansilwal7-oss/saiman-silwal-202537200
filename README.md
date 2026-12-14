@@ -10,7 +10,7 @@ A redesigned public coursework archive for Web Programming. The site indexes **2
 
 Use **Find an assignment** to search indexed filenames, or select a weekly collection in the folder browser. Choose a file to preview it. HTML files render in an isolated sandbox with scripts enabled; Markdown is formatted; images display directly; and source files appear as readable text. Previews are limited to 2 MB, with an **Open raw** link for larger files.
 
-The Week 11.2–14.2 cards link directly to the corresponding original assignment folders in the public [WEB-PROGRAMMING repository](https://github.com/saimansilwal7-oss/WEB-PROGRAMMING). Week 12.2 and Week 13.1 also include extended practice pages; Week 14.2 includes a local Node.js server that must be run with Node.js and cannot execute on GitHub Pages.
+The Week 11.1–14.2 assignment cards open interactive previews inside the main portfolio page, so the professor can access every later-week demo from one student URL. Each card also links to the matching source submission folder in the public [WEB-PROGRAMMING repository](https://github.com/saimansilwal7-oss/WEB-PROGRAMMING). Week 12.2 and Week 13.1 include extended practice pages; Week 14.2 includes a local Node.js server that must be run with Node.js and cannot execute on GitHub Pages.
 
 ## Design and accessibility
 
@@ -22,7 +22,7 @@ The archive uses a static index of public GitHub folder links and requires no si
 
 ## Live weekly assignment pages
 
-The following later-week demos are deployed inside this GitHub Pages site. Open each link to use the interactive assignment page:
+The following later-week demos are deployed inside this GitHub Pages site and can be opened from the embedded viewer on the main page:
 
 - [Week 11.1 — React Project Gallery](./Week%2011.1/preview.html)
 - [Week 11.2 — Conditional UI & Catalog](./live/WEEK%2011.2/index.html)
