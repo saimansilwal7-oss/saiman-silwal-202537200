@@ -20,6 +20,21 @@ The portfolio uses a responsive editorial-style redesign, clear contrast, visibl
 
 The archive uses a static index of public GitHub folder links and requires no sign-in or GitHub token. GitHub's public API and raw-file hosting have unauthenticated rate limits. Non-HTML source files are preview-only and are not executed.
 
+## Live weekly assignment pages
+
+The following later-week demos are deployed inside this GitHub Pages site. Open each link to use the interactive assignment page:
+
+- [Week 11.1 — React Project Gallery](./Week%2011.1/preview.html)
+- [Week 11.2 — Conditional UI & Catalog](./live/WEEK%2011.2/index.html)
+- [Week 12.1 — State, Lists & Shared Counters](./live/WEEK%2012.1/index.html) (source folder: [Week 12](https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2012))
+- [Week 12.2 — Effects & Remote Data](./live/WEEK%2012.2/index.html)
+- [Week 13.1 — Forms & Validation](./live/WEEK%2013.1/index.html)
+- [Week 13.2 — Client-side Routing & Course Catalog](./live/WEEK%2013.2/index.html)
+- [Week 14.1 — Fetch API & GitHub Explorer](./live/WEEK%2014.1/index.html)
+- [Week 14.2 — Node.js & Grade Calculator](./live/WEEK%2014.2/index.html)
+
+Week 14.2's browser demo covers the grade calculator and route concepts; the actual Node.js HTTP server still needs to be run locally with Node.js. No Week 15 folder or task source was present in the coursework repository, so no Week 15 submission has been added.
+
 ## Source
 
 [Website source repository](https://github.com/saimansilwal7-oss/saiman-silwal-202537200) · deployed from the `main` branch root through GitHub Pages.
