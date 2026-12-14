@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Week 14.2 · Node.js Practice</title><style>*{box-sizing:border-box}body{margin:0;padding:24px;background:#101827;color:#e5edf8;font:16px/1.65 system-ui}.wrap{max-width:900px;margin:auto}.card{background:#19283d;border:1px solid #35465e;border-radius:14px;padding:22px;margin:16px 0}h1,h2{color:#a7f36b}pre{white-space:pre-wrap;overflow:auto;background:#0b1422;padding:15px;border-radius:9px;color:#dce9fa}a{color:#a7f36b}</style></head><body><main class="wrap"><p><a href="index.html">← Week 14.2 index</a></p><h1>Node.js · Practice Exercises</h1><section class="card"><h2>1. Synchronous vs asynchronous file reading</h2><p><code>readFileSync()</code> blocks the current execution until the file is read. <code>fs/promises.readFile()</code> returns a Promise, allowing the event loop to continue handling other work while the operation is pending. Prefer asynchronous file I/O in server request handlers.</p><pre><code>const fs = require("node:fs/promises");
+async function readData(file) {
+  const text = await fs.readFile(file, "utf8");
+  return JSON.parse(text);
+}</code></pre></section><section class="card"><h2>2. module.exports vs exports</h2><p><code>exports</code> initially references <code>module.exports</code>. Adding properties to exports works, but reassigning exports alone does not replace the value that require() receives. Use module.exports when exporting one function or object.</p><pre><code>exports.add = (a, b) => a + b;
+module.exports = { multiply: (a, b) => a * b };</code></pre></section><section class="card"><h2>3. List files and sizes</h2><p>Use fs/promises.readdir with Dirent objects and fs.stat to report each regular file's size. The runnable implementation is in <code>list-files.js</code>.</p><pre><code>node list-files.js
+node list-files.js ./some-folder</code></pre></section><section class="card"><h2>4. HTTP status codes</h2><ul><li>200 — request succeeded</li><li>404 — requested route or resource was not found</li><li>405 — method is not supported by the route</li><li>500 — unexpected server-side failure</li></ul></section><section class="card"><h2>5. Test the local server</h2><pre><code>npm start
+# In another terminal:
+curl http://localhost:3000/health
+curl http://localhost:3000/time
+curl http://localhost:3000/data
+curl http://localhost:3000/unknown</code></pre></section></main></body></html>
