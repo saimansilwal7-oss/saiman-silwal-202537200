@@ -1,1 +1,36 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="description" content="React Router course catalog for Week 13.2"><title>Course Hub · Week 13.2</title></head><body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="React Router course catalog for Week 13.2">
+<title>Course Hub · Week 13.2</title>
+<style>
+:root{font-family:Inter,system-ui,sans-serif;color:#edf4ff;background:#101827;font-synthesis:none}*{box-sizing:border-box}body{margin:0;min-width:320px;line-height:1.6}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px max(5vw,20px);background:#19283d;border-bottom:1px solid #35465e}.brand{font-size:1.2rem;font-weight:800;color:#a7f36b;text-decoration:none}.top nav{display:flex;gap:18px;flex-wrap:wrap}.top nav a{color:#c5d2e4;text-decoration:none}.top nav a.active{color:#a7f36b}main{width:min(1000px,92%);margin:38px auto;min-height:65vh}.hero,.card{padding:clamp(22px,4vw,38px);border:1px solid #35465e;border-radius:18px;background:#19283d}.hero{background:linear-gradient(135deg,#1d3552,#142238)}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1}.eyebrow{color:#a7f36b;font-size:.8rem;font-weight:800;letter-spacing:.14em}.button{display:inline-block;background:#a7f36b;color:#102012;padding:10px 16px;border-radius:9px;text-decoration:none;font-weight:800}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card span{color:#a7f36b;font-size:.85rem}.card a{color:#a7f36b}.detail{max-width:720px}footer{text-align:center;padding:22px;color:#aebbd0;border-top:1px solid #35465e}@media(max-width:600px){.top{align-items:flex-start;flex-direction:column}.top nav{gap:12px}}
+</style>
+<script type="importmap">
+{"imports":{"react":"https://esm.sh/react@18.3.1","react-dom/client":"https://esm.sh/react-dom@18.3.1/client","react-router-dom":"https://esm.sh/react-router-dom@6.28.0?external=react,react-dom"}}
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+import React from "react";
+import {createRoot} from "react-dom/client";
+import {HashRouter,Link,NavLink,Route,Routes,useParams} from "react-router-dom";
+const courses=[
+{id:"web101",title:"HTML Foundations",category:"Web",level:"Beginner",credits:3,description:"Build accessible pages with semantic HTML, forms, and document structure."},
+{id:"js202",title:"JavaScript Essentials",category:"Programming",level:"Beginner",credits:3,description:"Practice variables, functions, arrays, DOM events, and asynchronous JavaScript."},
+{id:"react301",title:"React Interfaces",category:"Programming",level:"Intermediate",credits:4,description:"Create reusable components and interactive interfaces with props and state."},
+{id:"api210",title:"Working with APIs",category:"Web",level:"Intermediate",credits:3,description:"Fetch remote data, handle errors, and render dynamic information."}
+];
+function Home(){return React.createElement("section",{className:"hero"},React.createElement("p",{className:"eyebrow"},"WEEK 13.2 · CLIENT-SIDE ROUTING"),React.createElement("h1",null,"Explore the Course Hub"),React.createElement("p",null,"Navigate between pages without a full reload. Open the catalog, inspect a course detail route, and test the fallback page."),React.createElement(Link,{className:"button",to:"/courses"},"Browse courses"))}
+function Catalog(){return React.createElement(React.Fragment,null,React.createElement("h1",null,"Course catalog"),React.createElement("p",null,"Select a course to open its dynamic route."),React.createElement("div",{className:"grid"},courses.map(c=>React.createElement("article",{className:"card",key:c.id},React.createElement("span",null,c.category+" · "+c.level),React.createElement("h2",null,c.title),React.createElement("p",null,c.description),React.createElement("p",null,c.credits+" credits"),React.createElement(Link,{to:"/courses/"+c.id},"View course →")))))}
+function CourseDetail(){const{courseId}=useParams();const c=courses.find(x=>x.id===courseId);if(!c)return React.createElement(NotFound,{message:"That course does not exist."});return React.createElement("article",{className:"card detail"},React.createElement("p",{className:"eyebrow"},"COURSE DETAILS"),React.createElement("h1",null,c.title),React.createElement("p",null,c.description),React.createElement("p",null,React.createElement("strong",null,"Category: "),c.category),React.createElement("p",null,React.createElement("strong",null,"Level: "),c.level),React.createElement("p",null,React.createElement("strong",null,"Credits: "),c.credits),React.createElement(Link,{to:"/courses"},"← Back to catalog"))}
+function About(){return React.createElement("section",{className:"card"},React.createElement("h1",null,"About this project"),React.createElement("p",null,"This coursework demonstrates React Router routes, navigation links, dynamic URL parameters, reusable page components, and a not-found route."))}
+function NotFound({message="The page you requested could not be found."}){return React.createElement("section",{className:"card"},React.createElement("h1",null,"404 · Page not found"),React.createElement("p",null,message),React.createElement(Link,{to:"/"},"Return home"))}
+function App(){return React.createElement(React.Fragment,null,React.createElement("header",{className:"top"},React.createElement(Link,{className:"brand",to:"/"},"Course Hub"),React.createElement("nav",null,React.createElement(NavLink,{to:"/",end:true},"Home"),React.createElement(NavLink,{to:"/courses"},"Courses"),React.createElement(NavLink,{to:"/about"},"About"))),React.createElement("main",null,React.createElement(Routes,null,React.createElement(Route,{path:"/",element:React.createElement(Home)}),React.createElement(Route,{path:"/courses",element:React.createElement(Catalog)}),React.createElement(Route,{path:"/courses/:courseId",element:React.createElement(CourseDetail)}),React.createElement(Route,{path:"/about",element:React.createElement(About)}),React.createElement(Route,{path:"*",element:React.createElement(NotFound)}))),React.createElement("footer",null,"Week 13.2 · React Router · Saiman Silwal"))}
+createRoot(document.getElementById("root")).render(React.createElement(HashRouter,null,React.createElement(App)));
+</script>
+</body>
+</html>
