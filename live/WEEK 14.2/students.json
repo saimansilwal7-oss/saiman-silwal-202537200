@@ -1,0 +1,26 @@
+{
+  "course": "Web Programming",
+  "students": [
+    {
+      "id": "S001",
+      "name": "Aarav",
+      "assignment": 85,
+      "midterm": 78,
+      "final": 92
+    },
+    {
+      "id": "S002",
+      "name": "Mina",
+      "assignment": 91,
+      "midterm": 88,
+      "final": 94
+    },
+    {
+      "id": "S003",
+      "name": "Noah",
+      "assignment": 67,
+      "midterm": 72,
+      "final": 70
+    }
+  ]
+}

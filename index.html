@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17263e">
+  <meta name="description" content="Saiman Silwal's web programming folders and file previews.">
+  <title>Saiman Silwal (202537200)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261111-anime-park">
+  <style>
+    .audit-showcase{width:min(1180px,calc(100% - 36px));margin:0 auto 54px;padding:clamp(22px,4vw,38px);border:1px solid #d7dfd5;border-radius:22px;background:linear-gradient(135deg,#f5f8ee,#eef4f2)}
+    .audit-showcase h2{margin:0;font:800 clamp(1.8rem,4vw,2.6rem)/1.1 Manrope, sans-serif;color:#202b27}
+    .audit-showcase .audit-intro{max-width:700px;color:#52615a;line-height:1.65}
+    .audit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+    .audit-card{display:flex;flex-direction:column;gap:12px;min-width:0;padding:22px;border:1px solid #d6dfd7;border-radius:16px;background:#fff}
+    .audit-card .audit-week{font:700 .76rem "DM Mono",monospace;letter-spacing:.1em;color:#57715d}
+    .audit-card h3{margin:0;font:800 1.25rem Manrope,sans-serif;color:#202b27}
+    .audit-card p{margin:0;color:#5c6962;line-height:1.6}
+    .audit-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+    .audit-actions a,.audit-actions button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 14px;border:1px solid #263b30;border-radius:9px;background:#263b30;color:#fff;font:700 .88rem "DM Sans",sans-serif;text-decoration:none;cursor:pointer}
+    .audit-actions a.secondary{background:#fff;color:#263b30}
+    .audit-actions a:focus-visible,.audit-actions button:focus-visible{outline:3px solid #c16a38;outline-offset:3px}
+    @media(max-width:680px){.audit-grid{grid-template-columns:1fr}.audit-showcase{width:calc(100% - 24px)}}
+  
+    /* Skip navigation has its own row above the header, so it never overlaps the name */
+    .skip-links{position:relative;inset:auto;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:10px;width:100%;max-width:none;margin:0;padding:12px clamp(16px,5vw,76px);transform:none;background:#0b1225;border-bottom:1px solid rgba(160,177,255,.24)}
+    .skip-links a{position:static;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 15px;border:1px solid rgba(205,216,255,.5);border-radius:8px;background:#172b45;color:#fff;font:700 .92rem "DM Sans",sans-serif;text-decoration:none;white-space:normal;box-shadow:0 3px 12px rgba(0,0,0,.2)}
+    .skip-links a:hover{background:#243d60}
+    .skip-links a:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
+    #main-content:focus,#week-9-assignments:focus{outline:3px solid #087e83;outline-offset:4px}
+    @media(max-width:480px){.skip-links{gap:8px;padding:10px 12px}.skip-links a{flex:1 1 100%;justify-content:flex-start;min-height:40px}}
+    @media(prefers-reduced-motion:reduce){.skip-links,.skip-links a{transition:none}}
+</style>
+  <link rel="stylesheet" href="redesign.css?v=20261207">
+</head>
+<body>
+  <nav class="skip-links" aria-label="Skip navigation">
+    <a href="#main-content">Skip to main content</a>
+    <a href="#week-9-assignments">Skip to Week 9 assignments</a>
+  </nav>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Saiman Silwal, Web Programming portfolio">
+      <span class="brand-mark" aria-hidden="true">SS</span>
+      <span class="brand-copy"><strong>Saiman Silwal</strong><small>WEB PROGRAMMING</small></span>
+    </a>
+    <div class="topbar-note"><span>STUDENT ID</span><strong>202537200</strong></div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="app-shell">
+    <section class="archive-heading" aria-label="Course archive">
+      <div class="archive-heading-copy">
+        <p class="eyebrow">2025 / PUBLIC COURSE ARCHIVE</p>
+        <h1>Code, collected<span>.</span></h1>
+      </div>
+      <div class="archive-count" aria-label="Twenty-one weekly collections">
+        <strong>21</strong>
+        <span>WEEKLY<br>COLLECTIONS</span>
+      </div>
+    </section>
+    <section class="archive-search" aria-label="Search course assignments">
+      <div class="archive-search-copy"><p class="eyebrow">QUICK FIND</p><h2>Find an assignment<span>.</span></h2><p>Search file names across your weekly collections and jump straight to the matching code or exercise.</p></div>
+      <div class="archive-search-control"><label class="visually-hidden" for="assignment-search">Search assignments by name</label><input id="assignment-search" type="search" placeholder="Try “book”, “login”, “fetch”, or “joke”…" autocomplete="off" aria-describedby="assignment-search-help"><span id="assignment-search-help">Searches the indexed assignment file names.</span><div id="assignment-search-results" class="assignment-search-results" role="list" aria-live="polite"></div></div>
+    </section>
+    <section class="file-workspace" aria-label="Shared folder browser">
+        <div class="file-toolbar">
+          <div id="repo-context" class="repo-context"><span class="context-icon">▧</span><span>Select a folder</span></div>
+          <nav id="breadcrumb" class="breadcrumb" aria-label="Current folder"></nav>
+        </div>
+        <nav id="shared-folders" class="shared-folders" aria-label="Shared folders"></nav>
+        <div class="browser-body">
+          <aside class="file-sidebar" aria-label="Repository files">
+            <div class="file-sidebar-heading"><span>FOLDERS &amp; FILES</span><button id="refresh-button" class="icon-button" type="button" title="Refresh folder" aria-label="Refresh folder" disabled>↻</button></div>
+            <div id="file-tree" class="file-tree"><div class="tree-placeholder">Choose a shared folder.</div></div>
+          </aside>
+          <section class="preview-pane" aria-label="File preview">
+            <div id="preview" class="preview-empty">
+              <div class="preview-art" aria-hidden="true">
+                <span class="art-sheet art-sheet-lime"></span>
+                <span class="art-sheet art-sheet-coral"></span>
+                <span class="art-sheet art-sheet-paper"><i></i><i></i><i></i><b>OPEN<br>FILE</b></span>
+                <span class="art-sticker">01</span>
+                <span class="art-spark">✳</span>
+              </div>
+              <p class="eyebrow">YOUR WORKSPACE</p>
+              <h2>Pick a file.<br>See it come to life.</h2>
+              <p>Choose an item from the explorer to open its output here.</p>
+            </div>
+          </section>
+        </div>
+        <div class="statusbar"><span id="status-message"><span class="status-dot muted"></span> Waiting for a folder</span><span id="branch-label">GITHUB</span></div>
+    </section>
+    </div>
+    <section class="assignment-hub" id="week-10-1" aria-labelledby="week-10-1-title">
+      <div class="assignment-heading">
+        <div><p class="eyebrow">WEB PROGRAMMING · WEEKLY PROJECT GALLERY</p><h2 id="week-10-1-title">Work in progress<span>.</span></h2><p>Every week gets its own showcase, project links, and original artwork — all collected here below the course archive.</p></div>
+        <span class="gallery-count">10 <small>FEATURED WEEKS</small></span>
+      </div>
+      <article class="week-feature-card">
+        <img class="week-feature-image" src="assets/week-10-1-showcase.svg" alt="Custom illustration of a laptop displaying Saiman's portfolio, with GitHub-inspired artwork and Week 10.1 project details">
+        <div class="week-feature-copy">
+          <p class="week-label">WEEK 10.1 · GIT &amp; GITHUB</p>
+          <h3>Personal Portfolio Repository</h3>
+          <p>I made this portfolio for the assignment and added a short introduction, my photo, skills, and links to two course projects. I also worked on the GitHub commit history so the changes are easier to follow.</p>
+          <ul class="week-checks"><li>Personal portfolio and profile photo</li><li>Skills and two course-project links</li><li>At least five meaningful commits</li></ul>
+          <div class="audit-actions">
+            <a href="https://saimansilwal7-oss.github.io/portfolio/" target="_blank" rel="noopener noreferrer">View live portfolio ↗</a>
+            <a class="secondary" href="https://github.com/saimansilwal7-oss/portfolio" target="_blank" rel="noopener noreferrer">Week 10.1 repository ↗</a>
+            <a class="secondary" href="https://github.com/saimansilwal7-oss/portfolio/commits/main" target="_blank" rel="noopener noreferrer">View commit history ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="week-feature-card" id="week-10-2" aria-labelledby="week-10-2-title">
+        <img class="week-feature-image" src="assets/week-10-2-showcase.svg" alt="Illustration of Saiman's portfolio website on a laptop and mobile phone, connected to a cloud hosting symbol with an accessibility check mark">
+        <div class="week-feature-copy">
+          <p class="week-label">WEEK 10.2 · DEPLOYMENT &amp; ACCESSIBILITY</p>
+          <h3 id="week-10-2-title">Publish the Portfolio</h3>
+          <p>For this week, I put my portfolio online with GitHub Pages and checked how it looks on a phone. I also worked on the HTML structure, keyboard use, image alt text, and color contrast.</p>
+          <ul class="week-checks"><li>Portfolio deployed with GitHub Pages</li><li>Semantic HTML and responsive mobile layout</li><li>JavaScript theme toggle interaction</li><li>Meaningful image alt text and keyboard-friendly controls</li><li>Lighthouse Accessibility score: 100/100</li></ul>
+          <div class="audit-actions">
+            <a href="https://saimansilwal7-oss.github.io/portfolio/" target="_blank" rel="noopener noreferrer">View deployed portfolio ↗</a>
+            <a class="secondary" href="https://github.com/saimansilwal7-oss/portfolio" target="_blank" rel="noopener noreferrer">Week 10.2 repository ↗</a>
+            <a class="secondary" href="https://github.com/saimansilwal7-oss/portfolio/actions" target="_blank" rel="noopener noreferrer">Check deployment workflow ↗</a>
+          </div>
+          <p class="week-label" style="margin-top:12px">COMPLETED · LIGHTHOUSE ACCESSIBILITY 100/100</p>
+        </div>
+      </article>
+      <article class="week-feature-card" id="week-11-1" aria-labelledby="week-11-1-title">
+        <div class="week-feature-image" role="img" aria-label="Week 11.1 React portfolio gallery preview" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#172944,#101827);color:#a7f36b;font:800 clamp(2rem,5vw,4rem) Manrope,sans-serif">REACT / 11.1</div>
+        <div class="week-feature-copy">
+          <p class="week-label">WEEK 11.1 · REACT COMPONENTS</p>
+          <h3 id="week-11-1-title">Portfolio Gallery Component</h3>
+          <p>For this assignment, I made a small project gallery with React. I split it into separate components, showed four projects from an array, and added buttons to filter them by technology.</p>
+          <ul class="week-checks"><li>Reusable ProjectCard with project details and links</li><li>ProjectList renders four cards from an array</li><li>Working ALL, REACT, NODE, and CSS filters</li><li>Responsive layout and README setup instructions</li></ul>
+          <div class="audit-actions">
+            <a href="Week%2011.1/preview.html" data-assignment-preview="Week 11.1 — React Project Gallery">Open inside this page ↗</a>
+            <a class="secondary" href="https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2011.1" target="_blank" rel="noopener noreferrer">Source submission ↗</a>
+            <a class="secondary" href="https://github.com/saimansilwal7-oss/saiman-silwal-202537200/tree/main/Week%2011.1" target="_blank" rel="noopener noreferrer">Week 11.1 source files ↗</a>
+          </div>
+        </div>
+      </article>
+      <section class="future-weeks" aria-labelledby="future-weeks-title">
+        <div class="future-heading"><div><p class="eyebrow">THE JOURNEY CONTINUES</p><h3 id="future-weeks-title">More of the journey<span>.</span></h3></div><p>The later course projects are organized here with working demos, source folders, and setup notes.</p></div>
+        <div class="future-week-grid">
+          <article class="future-week-card"><span class="future-art" aria-hidden="true">11.2</span><div><span class="future-tag">WEEK 11.2 · LIVE DEMO</span><h4>Conditional UI & Catalog</h4><p>React patterns · filters · empty states</p><a href="live/WEEK%2011.2/index.html" data-assignment-preview="Week 11.2 — Conditional UI & Catalog">Open inside this page ↗</a><br><a href="https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2011.2" target="_blank" rel="noopener noreferrer">Source submission ↗</a></div></article>
+          <article class="future-week-card"><span class="future-art" aria-hidden="true">12.1</span><div><span class="future-tag">WEEK 12.1 · LIVE DEMO</span><h4>Stateful Lists & Shared Counters</h4><p>Shared state · add/remove · toggles</p><a href="live/WEEK%2012.1/index.html" data-assignment-preview="Week 12.1 — State, Lists & Shared Counters">Open inside this page ↗</a><br><a href="https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2012" target="_blank" rel="noopener noreferrer">Source submission ↗</a></div></article>
+          <article class="future-week-card"><span class="future-art" aria-hidden="true">12.2</span><div><span class="future-tag">WEEK 12.2 · LIVE DEMO</span><h4>Effects & Remote Data</h4><p>Timers · document title · API fetch</p><a href="live/WEEK%2012.2/index.html" data-assignment-preview="Week 12.2 — Effects & Remote Data">Open inside this page ↗</a><br><a href="https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2012.2" target="_blank" rel="noopener noreferrer">Source submission ↗</a></div></article>
+          <article class="future-week-card"><span class="future-art" aria-hidden="true">13.1</span><div><span class="future-tag">WEEK 13.1 · LIVE DEMO</span><h4>Form Experience Lab</h4><p>Multi-step validation · live preview</p><a href="live/WEEK%2013.1/index.html" data-assignment-preview="Week 13.1 — Forms & Validation">Open inside this page ↗</a><br><a href="https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2013.1" target="_blank" rel="noopener noreferrer">Source submission ↗</a></div></article>
+          <article class="future-week-card"><span class="future-art" aria-hidden="true">13.2</span><div><span class="future-tag">WEEK 13.2 · LIVE DEMO</span><h4>Course Router</h4><p>Catalog · detail routes · fallback</p><a href="live/WEEK%2013.2/index.html" data-assignment-preview="Week 13.2 — Client-side Routing">Open inside this page ↗</a><br><a href="https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2013.2" target="_blank" rel="noopener noreferrer">Source submission ↗</a></div></article>
+          <article class="future-week-card"><span class="future-art" aria-hidden="true">14.1</span><div><span class="future-tag">WEEK 14.1 · LIVE DEMO</span><h4>GitHub API Explorer</h4><p>Fetch · query parameters · error states</p><a href="live/WEEK%2014.1/index.html" data-assignment-preview="Week 14.1 — GitHub API Explorer">Open inside this page ↗</a><br><a href="https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2014.1" target="_blank" rel="noopener noreferrer">Source submission ↗</a></div></article>
+          <article class="future-week-card"><span class="future-art" aria-hidden="true">14.2</span><div><span class="future-tag">WEEK 14.2 · LIVE DEMO</span><h4>Node.js & Grade Calculator</h4><p>HTTP routes · JSON · weighted grades</p><a href="live/WEEK%2014.2/index.html" data-assignment-preview="Week 14.2 — Node.js & Grade Calculator">Open inside this page ↗</a><br><a href="https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2014.2" target="_blank" rel="noopener noreferrer">Source submission ↗</a></div></article>
+        </div>
+      </section>
+        <section class="assignment-viewer" id="assignment-viewer" aria-labelledby="assignment-viewer-title" hidden>
+          <div class="assignment-viewer-heading">
+            <div><p class="eyebrow">SINGLE-PAGE ASSIGNMENT VIEWER</p><h3 id="assignment-viewer-title">Assignment preview</h3><p id="assignment-viewer-description">The selected assignment opens here without leaving the main portfolio URL.</p></div>
+            <div class="assignment-viewer-actions"><a id="assignment-open-full" href="#" target="_blank" rel="noopener noreferrer">Open full demo ↗</a><button id="assignment-close" type="button">Close preview</button></div>
+          </div>
+          <iframe id="assignment-frame" title="Selected Web Programming assignment preview" loading="lazy" sandbox="allow-scripts allow-forms allow-same-origin"></iframe>
+        </section>
+    </section>
+    <section class="proposal-section" id="proposal" aria-labelledby="proposal-section-title">
+      <div class="proposal-heading">
+        <p class="eyebrow">OUR GROUP PROJECT</p>
+        <h2 id="proposal-section-title">Project<br>Proposal<span>.</span></h2>
+        <p>Explore our Group 4 student budget tracker proposal, with the project idea, goals, planned features, and team details.</p>
+      </div>
+      <article class="proposal-card" aria-labelledby="proposal-title">
+      <div class="proposal-card-mark" aria-hidden="true">G4</div>
+      <div class="proposal-card-copy">
+        <p class="eyebrow">FEATURED TEAM PROJECT</p>
+        <h2 id="proposal-title">Group 4 — Project Proposal<span>.</span></h2>
+        <p>Explore our student budget tracker proposal, including the project overview, goals, planned features, and team details.</p>
+      </div>
+      <a class="proposal-card-button" href="https://sushant0101n-gif.github.io/team-4-project/proposal/index.html" target="_blank" rel="noopener noreferrer">Open Proposal <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+    <section class="audit-showcase" id="week-9-assignments" tabindex="-1" aria-labelledby="audit-showcase-title">
+      <p class="eyebrow">FEATURED INDIVIDUAL ASSIGNMENTS · TEAM 4 PROJECT</p>
+      <h2 id="audit-showcase-title">Lighthouse audits<span>.</span></h2>
+      <p class="audit-intro">These two assignments audit the Group 4 Student Budget Tracker. The Team 4 website is the audit target; this personal portfolio presents the reports, evidence, and optimization work.</p>
+      <div class="audit-grid">
+        <article class="audit-card">
+          <span class="audit-week">WEEK 9.1 · ACCESSIBILITY</span>
+          <h3>Accessibility Audit Report</h3>
+          <p>Accessibility audit for the Group 4 Student Budget Tracker. The latest supplied PageSpeed Insights report (5 November 2026) shows 100/100 Accessibility. The earlier 81/100 result is retained only as the original baseline, not the latest score.</p>
+          <div class="audit-actions">
+            <button type="button" data-open-week="Week 9.1" data-open-file="index.html">Open Week 9.1 assignment page</button>
+            <a class="secondary" href="https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%209.1" target="_blank" rel="noopener noreferrer">All Week 9.1 files ↗</a>
+            <a class="secondary" href="https://sushant0101n-gif.github.io/team-4-project/" target="_blank" rel="noopener noreferrer">Open Team 4 site ↗</a>
+          </div>
+        </article>
+        <article class="audit-card">
+          <span class="audit-week">WEEK 9.2 · PERFORMANCE</span>
+          <h3>Performance Audit Report</h3>
+          <p>Performance optimization assignment for the Group 4 Student Budget Tracker. The latest supplied PageSpeed Insights report (5 November 2026) shows 99/100 Performance, exceeding the 80-point target and 90-point bonus target. The five documented techniques and original implementation files are linked on the assignment page.</p>
+          <div class="audit-actions">
+            <button type="button" data-open-week="Week 9.2" data-open-file="index.html">Open Week 9.2 assignment page</button>
+            <a class="secondary" href="https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%209.2" target="_blank" rel="noopener noreferrer">All Week 9.2 files ↗</a>
+            <a class="secondary" href="https://sushant0101n-gif.github.io/team-4-project/" target="_blank" rel="noopener noreferrer">Open Team 4 site ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="audit-showcase" id="custom-404" aria-labelledby="custom-404-title">
+      <p class="eyebrow">INDIVIDUAL ASSIGNMENT · ERROR HANDLING</p>
+      <h2 id="custom-404-title">Custom 404 page<span>.</span></h2>
+      <p class="audit-intro">A custom, responsive page helps visitors recover when they follow a broken or unavailable link. The page is also installed at the root of this website so GitHub Pages can display it for missing URLs.</p>
+      <div class="audit-grid">
+        <article class="audit-card">
+          <span class="audit-week">CUSTOM PAGE · 404</span>
+          <h3>Page Not Found</h3>
+          <p>Designed with responsive styling, accessible navigation, and a direct route back to the portfolio homepage.</p>
+          <div class="audit-actions">
+            <a href="404.html">Preview custom 404 page ↗</a>
+            <a class="secondary" href="https://github.com/saimansilwal7-oss/custom-404.html" target="_blank" rel="noopener noreferrer">Assignment repository ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-heading">
+        <p class="eyebrow">A LITTLE HELLO GOES A LONG WAY</p>
+        <h2 id="contact-title">Let's talk<span>.</span></h2>
+        <p>Have a question, idea, or project in mind? Send me a message using the form below.</p>
+      </div>
+      <form class="site-contact-form" id="site-contact-form" action="#" method="post">
+        <div class="site-contact-grid">
+          <div class="site-contact-field">
+            <label for="contact-name">Full name <span>*</span></label>
+            <input id="contact-name" name="name" type="text" placeholder="Your name" minlength="2" maxlength="60" autocomplete="name" required>
+            <small>Enter at least 2 characters.</small>
+          </div>
+          <div class="site-contact-field">
+            <label for="contact-email">Email address <span>*</span></label>
+            <input id="contact-email" name="email" type="email" placeholder="you@example.com" maxlength="120" autocomplete="email" required>
+            <small>Use a valid email address.</small>
+          </div>
+          <div class="site-contact-field site-contact-full">
+            <label for="contact-subject">Subject <span>*</span></label>
+            <input id="contact-subject" name="subject" type="text" placeholder="What is this about?" minlength="3" maxlength="100" required>
+          </div>
+          <div class="site-contact-field site-contact-full">
+            <label for="contact-message">Message <span>*</span></label>
+            <textarea id="contact-message" name="message" placeholder="Write your message here..." minlength="10" maxlength="1000" required></textarea>
+            <small>Write between 10 and 1,000 characters.</small>
+          </div>
+        </div>
+        <div class="site-contact-actions">
+          <button class="site-contact-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
+          <span class="site-contact-note">* Required fields · HTML5 validation enabled</span>
+        </div>
+        <p class="site-contact-status" id="site-contact-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+    <script>
+      document.querySelector("#site-contact-form").addEventListener("submit", function(event) {
+        event.preventDefault();
+        if (!this.reportValidity()) return;
+        const name = document.querySelector("#contact-name").value.trim();
+        const status = document.querySelector("#site-contact-status");
+        status.textContent = "Thanks, " + name + "! Your form is valid. This demo does not send messages to a server.";
+        status.classList.add("is-visible");
+      });
+    </script>
+    <script src="app.js?v=20261105-2"></script>
+
+<script>
+(function(){
+  const viewer=document.getElementById('assignment-viewer');
+  const frame=document.getElementById('assignment-frame');
+  const title=document.getElementById('assignment-viewer-title');
+  const description=document.getElementById('assignment-viewer-description');
+  const full=document.getElementById('assignment-open-full');
+  document.querySelectorAll('[data-assignment-preview]').forEach(link=>{
+    link.addEventListener('click',event=>{
+      event.preventDefault();
+      const url=link.getAttribute('href');
+      title.textContent=link.dataset.assignmentPreview;
+      description.textContent='This assignment is displayed inside the main personal website. Use the source submission link on its card for the coursework files.';
+      full.href=url;
+      frame.src=url;
+      frame.title=link.dataset.assignmentPreview+' preview';
+      viewer.hidden=false;
+      viewer.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+  document.getElementById('assignment-close').addEventListener('click',()=>{
+    viewer.hidden=true;
+    frame.src='about:blank';
+  });
+})();
+</script>
+</body>
+</html>
