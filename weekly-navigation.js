@@ -72,6 +72,16 @@
     tasks.className = "weekly-task-grid";
 
     const laterAssignments = {
+      "Week 10.1": {
+        title: "Personal Portfolio",
+        demo: "https://saimansilwal7-oss.github.io/portfolio/",
+        source: "https://github.com/saimansilwal7-oss/portfolio"
+      },
+      "Week 10.2": {
+        title: "Responsive & Accessible Portfolio",
+        demo: "https://saimansilwal7-oss.github.io/portfolio/",
+        source: "https://github.com/saimansilwal7-oss/portfolio"
+      },
       "Week 11.1": {
         title: "React Portfolio Gallery",
         demo: "Week%2011.1/preview-2026.html",
