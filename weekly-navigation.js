@@ -11,9 +11,9 @@
       <div>
         <p class="eyebrow">COURSEWORK · WEEK BY WEEK</p>
         <h2 id="weekly-navigation-title">Explore the assignments<span>.</span></h2>
-        <p>Choose a week to see its tasks. Select a task to open its work below.</p>
+        <p>One list for every week. Open a task or its source directly from here.</p>
       </div>
-      <span class="weekly-navigation-note">WEEK 01 → 14</span>
+      <span class="weekly-navigation-note">WEEKS 01–14</span>
     </div>
     <div class="weekly-list" aria-label="Weekly assignment list"></div>
   `;
@@ -43,19 +43,9 @@
   }
 
   function openSourceTask(folder, path) {
-    return async () => {
-      try {
-        await loadSharedFolder(folder);
-        const entry = state.treeByPath.get(path);
-        if (!entry || entry.type !== "blob") {
-          setStatus("That task file is not available in the saved folder index.");
-          return;
-        }
-        openFile(entry);
-        document.querySelector(".file-workspace")?.scrollIntoView({ behavior: "smooth", block: "start" });
-      } catch (error) {
-        setStatus("Could not open this task: " + error.message);
-      }
+    return () => {
+      const url = folder.url.replace(/\/$/, "") + "/" + path.split("/").map(encodeURIComponent).join("/");
+      window.open(url, "_blank", "noopener");
     };
   }
 
@@ -125,22 +115,7 @@
     };
 
     function openAssignmentPreview(url, title) {
-      const viewer = document.getElementById("assignment-viewer");
-      const frame = document.getElementById("assignment-frame");
-      const heading = document.getElementById("assignment-viewer-title");
-      const description = document.getElementById("assignment-viewer-description");
-      const full = document.getElementById("assignment-open-full");
-      if (!viewer || !frame || !heading || !description || !full) {
-        window.open(url, "_blank", "noopener");
-        return;
-      }
-      heading.textContent = title;
-      description.textContent = "This assignment is open inside your personal website. Use Open full demo if you want to view it in a separate tab.";
-      full.href = url;
-      frame.src = url;
-      frame.title = title + " preview";
-      viewer.hidden = false;
-      viewer.scrollIntoView({ behavior: "smooth", block: "start" });
+      window.open(url, "_blank", "noopener");
     }
 
     if (laterAssignments[folder.label]) {
