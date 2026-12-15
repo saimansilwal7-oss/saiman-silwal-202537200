@@ -44,7 +44,7 @@
 
   function openSourceTask(folder, path) {
     return () => {
-      const url = folder.url.replace(/\/$/, "") + "/" + path.split("/").map(encodeURIComponent).join("/");
+      const url = folder.url.replace("/tree/", "/blob/").replace(/\/$/, "") + "/" + path.split("/").map(encodeURIComponent).join("/");
       window.open(url, "_blank", "noopener");
     };
   }
