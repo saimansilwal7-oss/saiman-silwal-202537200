@@ -81,12 +81,75 @@
     const tasks = document.createElement("div");
     tasks.className = "weekly-task-grid";
 
-    if (folder.label === "Week 11.1") {
-      tasks.append(makeTask("Open React Portfolio Gallery", () => {
-        window.location.href = "Week%2011.1/preview-2026.html";
+    const laterAssignments = {
+      "Week 11.1": {
+        title: "React Portfolio Gallery",
+        demo: "Week%2011.1/preview-2026.html",
+        source: "https://github.com/saimansilwal7-oss/saiman-silwal-202537200/tree/main/Week%2011.1"
+      },
+      "Week 11.2": {
+        title: "Conditional UI & Catalog",
+        demo: "live/WEEK%2011.2/index.html",
+        source: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2011.2"
+      },
+      "Week 12": {
+        title: "Stateful Lists & Shared Counters",
+        demo: "live/WEEK%2012.1/index.html",
+        source: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2012"
+      },
+      "Week 12.2": {
+        title: "Effects & Remote Data",
+        demo: "live/WEEK%2012.2/index.html",
+        source: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2012.2"
+      },
+      "Week 13.1": {
+        title: "Forms & Validation",
+        demo: "live/WEEK%2013.1/index.html",
+        source: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2013.1"
+      },
+      "Week 13.2": {
+        title: "Client-side Routing",
+        demo: "live/WEEK%2013.2/index.html",
+        source: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2013.2"
+      },
+      "Week 14.1": {
+        title: "GitHub API Explorer",
+        demo: "live/WEEK%2014.1/index.html",
+        source: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2014.1"
+      },
+      "Week 14.2": {
+        title: "Node.js & Grade Calculator",
+        demo: "live/WEEK%2014.2/index.html",
+        source: "https://github.com/saimansilwal7-oss/WEB-PROGRAMMING/tree/main/Week%2014.2"
+      }
+    };
+
+    function openAssignmentPreview(url, title) {
+      const viewer = document.getElementById("assignment-viewer");
+      const frame = document.getElementById("assignment-frame");
+      const heading = document.getElementById("assignment-viewer-title");
+      const description = document.getElementById("assignment-viewer-description");
+      const full = document.getElementById("assignment-open-full");
+      if (!viewer || !frame || !heading || !description || !full) {
+        window.open(url, "_blank", "noopener");
+        return;
+      }
+      heading.textContent = title;
+      description.textContent = "This assignment is open inside your personal website. Use Open full demo if you want to view it in a separate tab.";
+      full.href = url;
+      frame.src = url;
+      frame.title = title + " preview";
+      viewer.hidden = false;
+      viewer.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    if (laterAssignments[folder.label]) {
+      const assignment = laterAssignments[folder.label];
+      tasks.append(makeTask("Open " + assignment.title, () => {
+        openAssignmentPreview(assignment.demo, folder.label + " — " + assignment.title);
       }, "weekly-task-primary"));
-      tasks.append(makeTask("Browse Week 11.1 source files on GitHub", () => {
-        window.open("https://github.com/saimansilwal7-oss/saiman-silwal-202537200/tree/main/Week%2011.1", "_blank", "noopener");
+      tasks.append(makeTask("View source files on GitHub", () => {
+        window.open(assignment.source, "_blank", "noopener");
       }));
     } else if (folder.label === "Week 10.2") {
       tasks.append(makeTask("Open deployed portfolio", () => {
