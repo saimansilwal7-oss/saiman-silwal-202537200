@@ -38,7 +38,7 @@ const projects = [
     techStack: ["React", "JavaScript", "CSS"],
     categories: ["REACT", "CSS"],
     githubUrl: "https://github.com/saimansilwal7-oss/saiman-silwal-202537200/tree/main/Week%2011.1",
-    demoUrl: "https://saimansilwal7-oss.github.io/saiman-silwal-202537200/Week%2011.1/preview.html"
+    demoUrl: "https://saimansilwal7-oss.github.io/saiman-silwal-202537200/Week%2011.1/preview-2026.html"
   }
 ];
 
