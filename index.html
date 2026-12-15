@@ -124,33 +124,8 @@
       });
     </script>
     <script src="app.js?v=20261105-2"></script>
-<script src="weekly-navigation.js?v=20261215-2"></script>
+<script src="weekly-navigation.js?v=20261215-simple-2"></script>
 
-<script>
-(function(){
-  const viewer=document.getElementById('assignment-viewer');
-  const frame=document.getElementById('assignment-frame');
-  const title=document.getElementById('assignment-viewer-title');
-  const description=document.getElementById('assignment-viewer-description');
-  const full=document.getElementById('assignment-open-full');
-  document.querySelectorAll('[data-assignment-preview]').forEach(link=>{
-    link.addEventListener('click',event=>{
-      event.preventDefault();
-      const url=link.getAttribute('href');
-      title.textContent=link.dataset.assignmentPreview;
-      description.textContent='This assignment is displayed inside the main personal website. Use the source submission link on its card for the coursework files.';
-      full.href=url;
-      frame.src=url;
-      frame.title=link.dataset.assignmentPreview+' preview';
-      viewer.hidden=false;
-      viewer.scrollIntoView({behavior:'smooth',block:'start'});
-    });
-  });
-  document.getElementById('assignment-close').addEventListener('click',()=>{
-    viewer.hidden=true;
-    frame.src='about:blank';
-  });
-})();
-</script>
+
 </body>
 </html>
